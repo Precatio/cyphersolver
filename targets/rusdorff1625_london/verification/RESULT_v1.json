@@ -1,0 +1,51 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "rusdorff1625_london H1: Bellin 1625 3x24 (+24) homophonic letter matrix on unseen bare London dispatch of 9/19 April 1625 (R0002224 00090R-00091L)",
+ "measured_at": "2026-12-22T07:21:50Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "0fb61375a1e21bb5b8bc5e70bb4f7e17fd19c292861c512a7bbd5cf8c525e1c3",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "5b50e1daa2e811a725b70c513465f51279e4e8a8518b634d6c44375ebf1ab6ac",
+  "key_bellin_letters_v1.tsv": "5c28eecebd101ca04f7e182a65c10954402e40911a2b0dc4e3bfb536b9d3f7ee",
+  "holdout_L2_v1.txt": "1937de577e23a3afb220cf5798f68f965789102514c21809b122c7309dd7f5b9",
+  "lexicon_fr_v1.txt": "7bd8e0f28047ef302ccc18a403f92874c2db546b013dfbba68e3e39cfb1e128a"
+ },
+ "git": {
+  "manifest_commit": "ec5385baf7cbf8a62e0de4a032b6b9296461b3ca",
+  "manifest_commit_on_remote": [
+   "fork/rusdorff1625_london"
+  ],
+  "issue_comment": null,
+  "rfc3161": null,
+  "head_at_measure": "ec5385baf7cbf8a62e0de4a032b6b9296461b3ca"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "e49f22a1e63b45781c49d618ff97f37084335996b84708879d14421a9d7088cf"
+ },
+ "python": "3.15.2",
+ "metric": "lex",
+ "groups": 107,
+ "coverage": 0.9813,
+ "score": 0.819,
+ "controls": {
+  "n": 200,
+  "seed": 1625,
+  "best": 0.1905,
+  "p95": 0.1333,
+  "mean": 0.0495,
+  "sd": 0.0466,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 16.53,
+ "criterion": {
+  "threshold": 0.45,
+  "margin": 0.2,
+  "bar": 0.45
+ },
+ "verdict": "VALIDATED"
+}
